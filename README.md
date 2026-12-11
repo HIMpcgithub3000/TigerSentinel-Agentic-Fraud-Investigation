@@ -49,9 +49,9 @@ TigerSentinel is a **graph-native, agentic fraud investigation platform** connec
 
 ### 🎬 Full End-to-End Demo Video
 
-<video src="https://github.com/HIMpcgithub3000/TigerSentinel-Agentic-Fraud-Investigation/raw/main/docs/demo/tigersentinel_demo.mp4" controls width="100%"></video>
+[![Watch TigerSentinel End-to-End Demo Video](docs/screenshots/demo_video_thumbnail.png)](https://github.com/HIMpcgithub3000/TigerSentinel-Agentic-Fraud-Investigation/blob/main/docs/demo/tigersentinel_demo.mp4)
 
-> **[▶ Open Demo Video (`docs/demo/tigersentinel_demo.mp4`)](docs/demo/tigersentinel_demo.mp4)** · **[⬇ Download Release Video & Original `.mov` (v1.0.0)](https://github.com/HIMpcgithub3000/TigerSentinel-Agentic-Fraud-Investigation/releases/tag/v1.0.0)** · **[🚀 Experience Local Analyst Console (`http://localhost:8787`)](http://localhost:8787)**
+> **[▶ Watch / Stream MP4 on GitHub (`docs/demo/tigersentinel_demo.mp4`)](docs/demo/tigersentinel_demo.mp4)** · **[⬇ Download Release Video & Original `.mov` (v1.0.0)](https://github.com/HIMpcgithub3000/TigerSentinel-Agentic-Fraud-Investigation/releases/tag/v1.0.0)** · **[🚀 Experience Local Analyst Console (`http://localhost:8787`)](http://localhost:8787)**
 
 **What the Live Recording Demonstrates:**
 1. **Landing & Live Triage Dashboard** → View all 20 benchmark investigations sorted by risk severity, regulatory exposure, and SAR status.
