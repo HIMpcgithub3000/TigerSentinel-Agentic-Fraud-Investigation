@@ -47,16 +47,19 @@ TigerSentinel is a **graph-native, agentic fraud investigation platform** connec
 
 ## Live Demo & Investigation Flow
 
-> **[▶ Experience the Live Analyst Console](http://localhost:8787)** *(Local or Docker Launch)*
+### 🎬 Full End-to-End Demo Video
 
-**Demonstration Flow (3 Minutes):**
-1. **Land on Triage Dashboard** → View all active benchmark investigations sorted by risk severity, regulatory exposure, and SAR eligibility.
-2. **Select Case HHG-014 (Bust-Out Syndicate)** → Watch the 8-stage agentic pipeline execute in real time.
-3. **Interactive Graph Canvas** → Explore the multi-hop Cytoscape graph showing 44 interconnected cards sharing mobile device fingerprints.
-4. **Inspect Competing Hypotheses** → Compare **Hypothesis A** (*Undocumented Shared Device Ring: 98% Confidence*) vs. **Hypothesis B** (*Legitimate Family Household: 2% Confidence*).
-5. **Review Immutable Evidence Ledger** → Verify timeline markers `EV-001` through `EV-006` with deterministic mathematical risk scores.
-6. **Open FinCEN SAR Filing Modal** → Inspect the auto-generated statutory narrative, multi-subject table, and compliance sign-off.
-7. **Verify TigerGraph Savanna Writeback** → Confirm the case is committed live to the TigerGraph Cloud graph storage (`CASE-2016-014`).
+<video src="https://github.com/HIMpcgithub3000/TigerSentinel-Agentic-Fraud-Investigation/raw/main/docs/demo/tigersentinel_demo.mp4" controls width="100%"></video>
+
+> **[▶ Open Demo Video (`docs/demo/tigersentinel_demo.mp4`)](docs/demo/tigersentinel_demo.mp4)** · **[⬇ Download Release Video & Original `.mov` (v1.0.0)](https://github.com/HIMpcgithub3000/TigerSentinel-Agentic-Fraud-Investigation/releases/tag/v1.0.0)** · **[🚀 Experience Local Analyst Console (`http://localhost:8787`)](http://localhost:8787)**
+
+**What the Live Recording Demonstrates:**
+1. **Landing & Live Triage Dashboard** → View all 20 benchmark investigations sorted by risk severity, regulatory exposure, and SAR status.
+2. **False-Positive Resolution (`HHG-001`)** → Watch the 8-stage LangGraph pipeline clear an alert (`risk_score: 0.61` → `0.24`, `$0.00` exposure) using `customer_baseline` and Bank Policy Rule R3.
+3. **Multi-Hop Syndicate Ring Discovery (`HHG-014`)** → Traverse `device_ring.gsql` (depth 3) in the Cytoscape Graph Explorer to expose dozens of linked cards sharing hardware profiles.
+4. **Evidence Ledger & Competing Hypotheses** → Inspect immutable, hash-sealed evidence (`EV-001`..`EV-005`) and competing hypothesis scoring (`88%` syndicate abuse vs. `14%` baseline).
+5. **FinCEN Form 111 SAR & L1/L2 Governance** → Review the statutory SAR narrative, multi-subject card list, and authorize next-best actions.
+6. **Architecture & State Machine Walkthrough** → Step through the deterministic TigerGraph MCP + LangGraph orchestration graph and temporal cutoff guarantees.
 
 ---
 
@@ -235,9 +238,11 @@ HackerEarthGoa/
 │   ├── validate_submission.py      # Contract compliance validator (100% pass)
 │   └── verify_live_savanna.py      # Live TigerGraph Cloud verification suite
 │
-├── docs/                           # Evidence, Screenshots, Demo Script & Blog
+├── docs/                           # Evidence, Demo Video, Screenshots & Blog
+│   ├── demo/
+│   │   └── tigersentinel_demo.mp4  # Full end-to-end demo recording (MP4)
 │   ├── screenshots/                # Application & Savanna Cloud visual proof
-│   └── demo_script.md              # 3-5 minute presentation walkthrough
+│   └── demo_script.md              # Presentation walkthrough script
 └── tests/                          # Automated test suite (65 passing tests)
 ```
 
@@ -406,7 +411,7 @@ TigerSentinel was benchmarked across all 20 complex scenarios from the official 
 - [x] **Docker Evaluator Ready:** One-click launch via `docker compose up --build`.
 - [x] **Zero Credential Exposure:** `.env` gitignored, clean `.env.example` provided.
 - [x] **Interactive Swiss Modern Console:** React 18 / Cytoscape graph canvas / SAR modal.
-- [x] **Demonstration Video & Script:** Documented in [docs/demo_script.md](docs/demo_script.md).
+- [x] **Demonstration Video & Script:** [Full Demo Recording (`docs/demo/tigersentinel_demo.mp4`)](docs/demo/tigersentinel_demo.mp4) · [Script (`docs/demo_script.md`)](docs/demo_script.md) · [Release Assets (`v1.0.0`)](https://github.com/HIMpcgithub3000/TigerSentinel-Agentic-Fraud-Investigation/releases/tag/v1.0.0).
 
 ---
 
